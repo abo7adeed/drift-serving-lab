@@ -1,0 +1,39 @@
+{
+  "baseline_validation_mae": 0.5438,
+  "dataset": {
+    "drift_factor": 2.5,
+    "drift_feature": "NOx(GT)",
+    "rows": 7674,
+    "stationary_rows": 600,
+    "stream_rows": 1535,
+    "train_rows": 4604,
+    "validation_rows": 1535
+  },
+  "detection_delay_requests": {
+    "error": 200,
+    "ks": null,
+    "psi": null
+  },
+  "false_alarms_per_1000": {
+    "error": 0.0,
+    "ks": 1000.0,
+    "psi": 1000.0
+  },
+  "false_alarms_stationary": {
+    "error": 0,
+    "ks": 100,
+    "psi": 100
+  },
+  "mae": {
+    "drifted_after_retrain": 0.7546,
+    "drifted_before_retrain": 0.7517,
+    "stationary": 0.474
+  },
+  "monitor_notes": {
+    "error": "measured on the drifted segment",
+    "ks": "not measurable: the monitor alarmed on every stationary row, so it cannot separate drift from the daily cycle",
+    "psi": "not measurable: the monitor alarmed on every stationary row, so it cannot separate drift from the daily cycle"
+  },
+  "retrains": 1,
+  "window": 200
+}
